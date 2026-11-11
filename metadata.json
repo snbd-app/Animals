@@ -69,7 +69,8 @@
     {
       "name" : "Frogs",
       "image" : "🐸",
-      "color" : "34C759"
+      "color" : "34C759",
+      "audioSource" : "[200703101950PacificChorusFrogsSoloNR.wav](https://freesound.org/s/32807/) by [daveincamas](https://freesound.org/people/daveincamas/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled."
     },
     {
       "name" : "Crickets",
@@ -92,7 +93,8 @@
     {
       "name" : "Tiger",
       "image" : "🐯",
-      "color" : "F5C944"
+      "color" : "F5C944",
+      "audioSource" : "[tiger roar](https://freesound.org/s/149190/) by [videog](https://freesound.org/people/videog/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled."
     },
     {
       "name" : "Chimpanzee",
@@ -108,7 +110,8 @@
     {
       "name" : "Lion",
       "image" : "🦁",
-      "color" : "FF9500"
+      "color" : "FF9500",
+      "audioSource" : "[Leijona karjuu ja tuhisee / Lion roaring and snorting at a zoo, exterior (Panthera leo)](https://freesound.org/s/344820/) by [YleArkisto](https://freesound.org/people/YleArkisto/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled."
     },
     {
       "name" : "Fox",
@@ -143,7 +146,8 @@
     {
       "name" : "Gorilla",
       "image" : "🦍",
-      "color" : "BD9D62"
+      "color" : "BD9D62",
+      "audioSource" : "[Gorillaschrei.wav](https://freesound.org/s/397054/) by [J0ck0](https://freesound.org/people/J0ck0/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Horse",
@@ -185,7 +189,7 @@
   "sorts" : "[{\"sortValue\":\"customSortIndex\",\"isForward\":true}]",
   "name" : "Animals",
   "image" : "jpeg",
-  "duration" : 132,
-  "size" : 1811073,
+  "duration" : 112,
+  "size" : 1415180,
   "description" : "Sounds from the animals of nature on planet Earth."
 }
