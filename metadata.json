@@ -99,7 +99,8 @@
     {
       "name" : "Chimpanzee",
       "image" : "🐒",
-      "color" : "E1C171"
+      "color" : "E1C171",
+      "audioSource" : "[chimpanzee.wav](https://freesound.org/s/400085/) by [Radio_fragola_gorizia](https://freesound.org/people/Radio_fragola_gorizia/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Leopard",
@@ -184,12 +185,18 @@
       "image" : "🦦",
       "color" : "8E5B3A",
       "audioSource" : "[River Otter](https://www.nps.gov/subjects/sound/sounds-otter.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
+    },
+    {
+      "name" : "Deer",
+      "image" : "🦌",
+      "color" : "8B5A2B",
+      "audioSource" : "[Czech Bohemia Deer Close](https://freesound.org/s/402808/) by [RobertMThomas](https://freesound.org/people/RobertMThomas/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled."
     }
   ],
   "sorts" : "[{\"sortValue\":\"customSortIndex\",\"isForward\":true}]",
   "name" : "Animals",
   "image" : "jpeg",
-  "duration" : 112,
-  "size" : 1415180,
+  "duration" : 116,
+  "size" : 1553231,
   "description" : "Sounds from the animals of nature on planet Earth."
 }
