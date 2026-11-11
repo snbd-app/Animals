@@ -4,56 +4,67 @@
     {
       "name" : "Sheep",
       "image" : "🐑",
-      "color" : "D6D6D6"
+      "color" : "D6D6D6",
+      "audioSource" : "[Sheep #1](https://bigsoundbank.com/sheep-1-s2343.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Rhino",
       "image" : "🦏",
-      "color" : "B4B4B4"
+      "color" : "B4B4B4",
+      "audioSource" : "[Rhinoceros Trumpeting Angry](https://freesound.org/s/350424/) by [bevibeldesign](https://freesound.org/people/bevibeldesign/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Elephant",
       "image" : "🐘",
-      "color" : "858585"
+      "color" : "858585",
+      "audioSource" : "[Elephant Trumpets Growls.flac](https://freesound.org/s/527845/) by [D.jones](https://freesound.org/people/D.jones/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Wolf",
       "image" : "🐺",
-      "color" : "5C5C5C"
+      "color" : "5C5C5C",
+      "audioSource" : "[Wolf](https://www.nps.gov/subjects/sound/sounds-wolf.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Pig",
       "image" : "🐷",
-      "color" : "E8A7BF"
+      "color" : "E8A7BF",
+      "audioSource" : "[Grumpy pig, with the mouth #1](https://bigsoundbank.com/grumpy-pig-1-s1658.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Turkey",
       "image" : "🦃",
-      "color" : "8B69CC"
+      "color" : "8B69CC",
+      "audioSource" : "[Wild Turkey.wav](https://freesound.org/s/684815/) by [itinerantmonk108](https://freesound.org/people/itinerantmonk108/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Cow",
       "image" : "🐄",
-      "color" : "2458D7"
+      "color" : "2458D7",
+      "audioSource" : "[Cow Moos #1](https://bigsoundbank.com/cow-moos-s0546.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Goose",
-      "image" : "🪿"
+      "image" : "🪿",
+      "audioSource" : "[Canada Geese](https://www.nps.gov/subjects/sound/sounds-canada-geese.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Rattlesnake",
       "image" : "🐍",
-      "color" : "65C490"
+      "color" : "65C490",
+      "audioSource" : "[Reptiles - Snake; Timber Rattlesnake, Rattle, Close Perspective](https://freesound.org/s/855914/) by [TheKingOfGeeks360](https://freesound.org/people/TheKingOfGeeks360/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Duck",
       "image" : "🦆",
-      "color" : "65A979"
+      "color" : "65A979",
+      "audioSource" : "[Ducks](https://bigsoundbank.com/ducks-s0276.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Alligator",
       "image" : "🐊",
-      "color" : "34C759"
+      "color" : "34C759",
+      "audioSource" : "[Alligator](https://www.nps.gov/subjects/sound/sounds-alligator.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Frogs",
@@ -63,17 +74,20 @@
     {
       "name" : "Crickets",
       "image" : "🦗",
-      "color" : "91A766"
+      "color" : "91A766",
+      "audioSource" : "[Crickets](https://www.nps.gov/subjects/sound/sounds-crickets.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Buffalo",
       "image" : "🦬",
-      "color" : "F6CD5B"
+      "color" : "F6CD5B",
+      "audioSource" : "[Bison](https://www.nps.gov/subjects/sound/sounds-bison.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Bee",
       "image" : "🐝",
-      "color" : "FFCC00"
+      "color" : "FFCC00",
+      "audioSource" : "[Bee](https://www.nps.gov/subjects/sound/sounds-bee.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Tiger",
@@ -88,7 +102,8 @@
     {
       "name" : "Leopard",
       "image" : "🐆",
-      "color" : "F7AA46"
+      "color" : "F7AA46",
+      "audioSource" : "[Leopard's Cough Isolated.wav](https://freesound.org/s/346402/) by [drobiumdesign](https://freesound.org/people/drobiumdesign/) is licensed under [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/). Trimmed and leveled."
     },
     {
       "name" : "Lion",
@@ -98,27 +113,32 @@
     {
       "name" : "Fox",
       "image" : "🦊",
-      "color" : "FF9500"
+      "color" : "FF9500",
+      "audioSource" : "[red fox screeching.mp3](https://freesound.org/s/537587/) by [craigsays](https://freesound.org/people/craigsays/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Cat",
       "image" : "🐱",
-      "color" : "F77D46"
+      "color" : "F77D46",
+      "audioSource" : "[Meow Cat #2](https://bigsoundbank.com/meow-cat-2-s1890.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Chicken",
       "image" : "🐔",
-      "color" : "E76151"
+      "color" : "E76151",
+      "audioSource" : "[Chickens](https://www.nps.gov/subjects/sound/sounds-chickens.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Squirrel",
       "image" : "🐿",
-      "color" : "BF6C37"
+      "color" : "BF6C37",
+      "audioSource" : "[Squirrel](https://www.nps.gov/subjects/sound/sounds-squirrel.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     },
     {
       "name" : "Donkey",
       "image" : "🫏",
-      "color" : "A05E23"
+      "color" : "A05E23",
+      "audioSource" : "[Donkey, braying #1](https://bigsoundbank.com/donkey-braying-1-s1549.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Gorilla",
@@ -128,23 +148,44 @@
     {
       "name" : "Horse",
       "image" : "🐴",
-      "color" : "A77D45"
+      "color" : "A77D45",
+      "audioSource" : "[Horse Neighing #3](https://bigsoundbank.com/horse-neighing-3-s0863.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Dog",
       "image" : "🐶",
-      "color" : "A06B23"
+      "color" : "A06B23",
+      "audioSource" : "[Barking Dog #2](https://bigsoundbank.com/barking-dog-2-s2954.html) by [BigSoundBank](https://bigsoundbank.com/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
     },
     {
       "name" : "Mosquito",
       "image" : "🦟",
-      "color" : "675127"
+      "color" : "675127",
+      "audioSource" : "[20060628.mosquito03.flac](https://freesound.org/s/20306/) by [dobroide](https://freesound.org/people/dobroide/) is licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Trimmed and leveled."
+    },
+    {
+      "name" : "Humpback Whale",
+      "image" : "🐋",
+      "color" : "2C6E9B",
+      "audioSource" : "[Humpback Whale](https://www.nps.gov/subjects/sound/sounds-humpback-whale.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
+    },
+    {
+      "name" : "Killer Whale",
+      "image" : "🐳",
+      "color" : "1C1C1E",
+      "audioSource" : "[Killer Whale](https://www.nps.gov/subjects/sound/sounds-orca.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
+    },
+    {
+      "name" : "Otter",
+      "image" : "🦦",
+      "color" : "8E5B3A",
+      "audioSource" : "[River Otter](https://www.nps.gov/subjects/sound/sounds-otter.htm) by the [National Park Service](https://www.nps.gov/subjects/sound/gallery.htm) is in the public domain. Trimmed and leveled."
     }
   ],
   "sorts" : "[{\"sortValue\":\"customSortIndex\",\"isForward\":true}]",
   "name" : "Animals",
   "image" : "jpeg",
-  "duration" : 209,
-  "size" : 17349336,
-  "description" : "Sounds from the animals of nature on planet Earth. test"
+  "duration" : 132,
+  "size" : 1811073,
+  "description" : "Sounds from the animals of nature on planet Earth."
 }
