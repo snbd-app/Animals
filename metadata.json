@@ -52,7 +52,7 @@
       "name" : "Rattlesnake",
       "image" : "🐍",
       "color" : "65C490",
-      "audioSource" : "[Reptiles - Snake; Timber Rattlesnake, Rattle, Close Perspective](https://freesound.org/s/855914/) by [TheKingOfGeeks360](https://freesound.org/people/TheKingOfGeeks360/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed and leveled."
+      "audioSource" : "[Reptiles - Snake; Timber Rattlesnake, Rattle, Close Perspective](https://freesound.org/s/855914/) by [TheKingOfGeeks360](https://freesound.org/people/TheKingOfGeeks360/) is licensed under [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/). Trimmed, leveled and converted to mono."
     },
     {
       "name" : "Duck",
@@ -197,6 +197,6 @@
   "name" : "Animals",
   "image" : "jpeg",
   "duration" : 116,
-  "size" : 1553231,
+  "size" : 1543440,
   "description" : "Sounds from the animals of nature on planet Earth."
 }
